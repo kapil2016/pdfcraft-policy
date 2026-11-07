@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PdfCraft Terms of Service</title>
+<meta name="description" content="The terms for using the PdfCraft Android app by appcraftstudio, including Ultra scan credits, purchases and optional ads.">
+<style>
+  /* Same look as the PdfCraft privacy policy: one readable column, system type, indigo accent. */
+  :root {
+    --bg: #ffffff;
+    --paper: #f7f8fc;
+    --ink: #111827;
+    --muted: #6b7280;
+    --rule: #e5e7eb;
+    --accent: #4f46e5;
+    --code: #f3f4f8;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0b1020; --paper: #141a2c; --ink: #e5e7eb; --muted: #9ca3af;
+      --rule: #232a40; --accent: #a5b4fc; --code: #171c2e; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0b1020; --paper: #141a2c; --ink: #e5e7eb; --muted: #9ca3af;
+    --rule: #232a40; --accent: #a5b4fc; --code: #171c2e; color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 40px 72px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; display: grid; gap: 28px; }
+  header { display: grid; gap: 8px; }
+  .badge {
+    justify-self: start; font-size: 13px; font-weight: 700; letter-spacing: 0.08em;
+    color: var(--accent); border: 1px solid var(--accent); padding: 2px 10px; border-radius: 999px;
+  }
+  h1 { font-size: clamp(28px, 6vw, 34px); letter-spacing: -0.6px; line-height: 1.15; margin: 0; }
+  .meta { color: var(--muted); margin: 0; font-size: 15px; }
+  .meta strong { color: var(--ink); font-weight: 600; }
+  .summary {
+    background: var(--paper); border-left: 3px solid var(--accent);
+    border-radius: 0 10px 10px 0; padding: 14px 18px;
+  }
+  .summary p { margin: 0 0 6px; }
+  .summary ul { margin: 0; padding-left: 20px; display: grid; gap: 4px; }
+  h2 { font-size: 20px; letter-spacing: -0.3px; margin: 0 0 10px; }
+  nav ol { margin: 0; padding-left: 22px; columns: 2 240px; column-gap: 28px; color: var(--muted); }
+  nav li { margin: 2px 0; }
+  nav a { color: var(--ink); text-decoration-color: var(--rule); }
+  nav a:hover, nav a:focus-visible { color: var(--accent); }
+  section { border-top: 1px solid var(--rule); padding-top: 22px; scroll-margin-top: 16px; }
+  section p, section ul { margin: 0 0 12px; max-width: 68ch; }
+  section ul { padding-left: 20px; display: grid; gap: 6px; }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  code { background: var(--code); padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--rule); border-radius: 10px; margin: 0 0 12px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { font-weight: 700; color: var(--muted); font-size: 13px; text-transform: uppercase; letter-spacing: 0.05em; }
+  tr:last-child td { border-bottom: 0; }
+  footer { color: var(--muted); font-size: 14px; border-top: 1px solid var(--rule); padding-top: 18px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="badge">PDFCRAFT</span>
+    <h1>Terms of Service</h1>
+    <p class="meta">Effective <strong>7 November 2026</strong> · Developer <strong>appcraftstudio</strong> · Android app <strong>com.pdfcraft</strong></p>
+  </header>
+
+  <div class="summary">
+    <p><strong>In short:</strong></p>
+    <ul>
+      <li>PdfCraft is free. Editing, merging, splitting, normal scanning and exporting cost nothing and happen on your phone.</li>
+      <li>Ultra scan reads pages with AI and is paid for in page credits. You get a few free pages and can buy more through Google Play or earn them by watching an optional ad.</li>
+      <li>Credits are for Ultra scan only. They have no cash value, don't expire and can't be sold or transferred.</li>
+      <li>Your documents are yours. Use the app lawfully. Don't use it to forge or falsify documents.</li>
+      <li>AI results can contain mistakes. Check them before you rely on them.</li>
+    </ul>
+  </div>
+
+  <nav aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#about">About these terms</a></li>
+      <li><a href="#who">Who can use PdfCraft</a></li>
+      <li><a href="#licence">Your licence to use the app</a></li>
+      <li><a href="#documents">Your documents</a></li>
+      <li><a href="#use">Acceptable use</a></li>
+      <li><a href="#ultra">Ultra scan and AI results</a></li>
+      <li><a href="#credits">Ultra scan credits</a></li>
+      <li><a href="#purchases">Purchases and refunds</a></li>
+      <li><a href="#ads">Optional video ads</a></li>
+      <li><a href="#own-key">Using your own Gemini key</a></li>
+      <li><a href="#third-party">Third-party services</a></li>
+      <li><a href="#ip">Ownership</a></li>
+      <li><a href="#changes-app">Changes to the app</a></li>
+      <li><a href="#warranty">Warranty and liability</a></li>
+      <li><a href="#end">Ending these terms</a></li>
+      <li><a href="#law">Governing law and consumer rights</a></li>
+      <li><a href="#changes">Changes to these terms</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+  </nav>
+
+  <section id="about">
+    <h2>1. About these terms</h2>
+    <p>These Terms of Service ("Terms") are an agreement between you and <strong>appcraftstudio</strong> ("we", "us"), the developer and seller of the PdfCraft app for Android ("the app"). By downloading, installing or using the app, you agree to these Terms and to our <a href="../">Privacy Policy</a>, which explains how data is handled. If you don't agree, please don't use the app.</p>
+    <p>Your use of Google Play, including payments, is also covered by the Google Play Terms of Service.</p>
+  </section>
+
+  <section id="who">
+    <h2>2. Who can use PdfCraft</h2>
+    <p>The app is a general-purpose document tool intended for people aged 13 and over. If you are under the age of majority where you live, you may only buy credits with the permission of a parent or guardian, who accepts these Terms on your behalf.</p>
+  </section>
+
+  <section id="licence">
+    <h2>3. Your licence to use the app</h2>
+    <p>We give you a personal, non-exclusive, non-transferable, revocable licence to install and use the app on Android devices you own or control. You may use the app for personal or work documents. You may not copy, sell, rent, sublicense, reverse engineer or modify the app, or distribute modified versions of it, except where the law expressly allows it.</p>
+  </section>
+
+  <section id="documents">
+    <h2>4. Your documents</h2>
+    <ul>
+      <li><strong>You keep ownership.</strong> We claim no rights in the PDFs, photos and scans you open, create or edit with the app.</li>
+      <li><strong>They stay on your phone.</strong> Editing and normal scanning happen on your device. The only time a page leaves your phone is when you choose to read it with Ultra scan (section 6).</li>
+      <li><strong>Keep your own copies.</strong> Files are kept in the app's private storage. Clearing the app's data or uninstalling the app deletes them, and we can't restore them because we don't keep copies. Save or share anything you want to keep, and keep a copy of the original before you edit an important document.</li>
+      <li><strong>You need the right to use them.</strong> Only open, edit and share documents that you own or are allowed to use.</li>
+    </ul>
+  </section>
+
+  <section id="use">
+    <h2>5. Acceptable use</h2>
+    <p>You agree not to use the app to:</p>
+    <ul>
+      <li>forge, falsify or alter documents to deceive anyone, such as identity documents, certificates, bank statements, invoices, contracts or official records, or to commit fraud;</li>
+      <li>infringe anyone's copyright or other rights, for example by removing watermarks or restrictions from documents you aren't allowed to change;</li>
+      <li>create, process or share content that is illegal where you live;</li>
+      <li>get Ultra scan credits without paying, for example by faking purchases or ad rewards, resetting your install to get more free pages, or exploiting bugs;</li>
+      <li>interfere with, overload or try to get unauthorised access to the app, our server or the services it uses, including by automated means.</li>
+    </ul>
+    <p>You are responsible for the documents you create and for how you use them. If you break these rules, we may remove credits obtained this way or stop providing Ultra scan to your install.</p>
+  </section>
+
+  <section id="ultra">
+    <h2>6. Ultra scan and AI results</h2>
+    <p>Ultra scan turns a scanned page into editable text. When you start it, each page image is sent to our server, which passes it to Google's Gemini AI to read the text and layout, and the result comes back to your phone. Our server doesn't store the page images or their text. Google processes them under the <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Gemini API Terms of Service</a>.</p>
+    <ul>
+      <li><strong>Results are produced by AI and can be wrong.</strong> Words, numbers, names, tables and layout may be misread or missed. Always check the result against the original before you rely on it, especially for legal, financial, medical or official documents.</li>
+      <li><strong>Only send pages you are allowed to share.</strong> Don't use Ultra scan on documents you have no right to process or that you're required to keep off third-party services.</li>
+      <li>Ultra scan needs an internet connection, and depends on our server and on Google. It may sometimes be slow or unavailable.</li>
+    </ul>
+  </section>
+
+  <section id="credits">
+    <h2>7. Ultra scan credits</h2>
+    <p>Ultra scan is paid for in page credits. Everything else in the app is free.</p>
+    <ul>
+      <li><strong>One credit reads one page.</strong> The app shows how many credits a scan needs before it's read. If a page can't be read, its credit is returned.</li>
+      <li><strong>Free pages:</strong> every install gets a few free pages (currently 3) to try Ultra scan. You can earn more by watching optional ads (section 9).</li>
+      <li><strong>Credits don't expire.</strong></li>
+      <li><strong>Credits belong to your phone,</strong> not to a Google account. They are kept on our server against an anonymous install ID and stay with the phone if you reinstall the app. They can't be moved to another phone and may be lost if the phone is factory reset. If that happens, contact us with your Google Play order number and we'll try to help.</li>
+      <li><strong>Credits are not money.</strong> They are a limited licence to use Ultra scan. They have no cash value and can't be exchanged for money, goods or services, or sold, traded or transferred.</li>
+      <li>If you ask us to delete the data our server holds for your install (see the Privacy Policy), any unused credits are deleted with it.</li>
+    </ul>
+  </section>
+
+  <section id="purchases">
+    <h2>8. Purchases and refunds</h2>
+    <p>Credit packs are sold as one-time in-app purchases through Google Play, which processes the payment. There are no subscriptions. Prices are shown in the app and in Google Play in your local currency, including any taxes Google collects. The current pack is:</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Pack</th><th>Credits</th><th>Price in India</th></tr></thead>
+        <tbody>
+          <tr><td>100 Ultra scan pages</td><td>100</td><td>₹200</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Prices in other countries are set in Google Play and may change. The price shown when you confirm a purchase is the price you pay.</p>
+    <ul>
+      <li><strong>Delivery:</strong> credits are added once our server has confirmed the purchase with Google Play, usually within seconds. If a payment is pending, they are added once it completes.</li>
+      <li><strong>Refunds:</strong> you can request a refund through Google Play under the <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">Google Play refund policy</a>. If a purchase is refunded or reversed, we remove the credits it gave, or what is left of them.</li>
+      <li><strong>Right of withdrawal (EEA and UK):</strong> credits are digital content supplied immediately. When you confirm a purchase you ask for immediate delivery and acknowledge that you lose the 14-day right of withdrawal once the credits are delivered. This doesn't affect your rights if the content is faulty or not as described.</li>
+      <li><strong>Problems:</strong> if you paid but didn't get your credits, contact us with your Google Play order number (it starts with GPA.) and the install ID shown on the <em>Ultra scan credits</em> screen, and we'll put it right.</li>
+    </ul>
+  </section>
+
+  <section id="ads">
+    <h2>9. Optional video ads</h2>
+    <p>On the <em>Ultra scan credits</em> screen you can choose to watch a short video ad from Google AdMob to earn a free Ultra scan page, a limited number of times a day. Ads are shown only when you tap <em>Watch ad</em>; the app shows no other ads. A page is given only when AdMob confirms the ad was watched to the end, and the daily limit and the number of pages per ad may change. Ads are made by third parties. We don't control their content and aren't responsible for the products or sites they promote.</p>
+  </section>
+
+  <section id="own-key">
+    <h2>10. Using your own Gemini key</h2>
+    <p>Instead of credits, you can paste your own Google Gemini API key into the app. Pages are then sent directly from your phone to Google under your key and don't use credits or pass through our server.</p>
+    <ul>
+      <li>Your use of the key is between you and Google, under Google's terms. You are responsible for any usage limits or charges on your Google account.</li>
+      <li>The key is stored on your phone only. Keep it private. We can't see it or recover it.</li>
+    </ul>
+  </section>
+
+  <section id="third-party">
+    <h2>11. Third-party services</h2>
+    <p>Some features rely on services from other companies, each under its own terms: Google Play (downloads and payments), Google's document scanner (scanning), Google Gemini (Ultra scan), Google AdMob (optional ads), Google Fonts (fonts in the editor) and Cloudflare (hosting our server). We aren't responsible for those services, and a feature may stop working if one of them changes or becomes unavailable.</p>
+    <p>The app includes open-source software, such as pdf-lib and PDF.js, used under its own licences.</p>
+  </section>
+
+  <section id="ip">
+    <h2>12. Ownership</h2>
+    <p>The app, including its code, design, icons and text, belongs to appcraftstudio or its licensors and is protected by copyright and other laws. These Terms don't give you any rights to our names, logos or content beyond using the app. This doesn't cover your documents, which stay yours (section 4).</p>
+  </section>
+
+  <section id="changes-app">
+    <h2>13. Changes to the app</h2>
+    <p>We may update the app to add features, fix problems or meet legal and platform requirements, and some updates may be needed to keep using Ultra scan. We may change or stop offering Ultra scan or the app. If we do, we'll give reasonable notice where possible, and where the law requires it we'll offer a remedy for credits you bought and couldn't use.</p>
+  </section>
+
+  <section id="warranty">
+    <h2>14. Warranty and liability</h2>
+    <p>We build the app with care, but we can't promise it will always be free of errors or available without interruption, or that Ultra scan results will be accurate. To the extent the law allows, the app is provided "as is". We aren't liable for lost or damaged documents, for losses caused by relying on AI results you didn't check, or for indirect losses. Our total liability to you for any claim relating to the app is limited to the amount you paid us for credits in the 12 months before the claim.</p>
+    <p>Nothing in these Terms limits liability that can't be limited by law, such as liability for death or personal injury caused by negligence or for fraud, or your statutory rights as a consumer, including the legal guarantee that digital content is as described and fit for purpose.</p>
+  </section>
+
+  <section id="end">
+    <h2>15. Ending these terms</h2>
+    <p>You can stop using the app at any time by uninstalling it. These Terms end when you do, except for the sections that by their nature should continue, such as ownership, liability and governing law. We may suspend Ultra scan for an install that breaks section 5.</p>
+  </section>
+
+  <section id="law">
+    <h2>16. Governing law and consumer rights</h2>
+    <p>These Terms are governed by the laws of India, and the courts of India have jurisdiction. This doesn't take away the protection of the mandatory consumer laws of the country where you live. If you live in the European Economic Area or the United Kingdom, you can bring a claim in the courts of your country of residence, and EU consumers can also use the <a href="https://consumer-redress.ec.europa.eu" target="_blank" rel="noopener">EU consumer redress</a> pages.</p>
+    <p>We only offer products and services that comply with applicable laws.</p>
+  </section>
+
+  <section id="changes">
+    <h2>17. Changes to these terms</h2>
+    <p>We may update these Terms, for example when the app or the law changes. We'll post the new version on this page with a new effective date. If a change is significant, we'll also tell you in the app or in the Google Play listing. If you keep using the app after the change, the new Terms apply.</p>
+  </section>
+
+  <section id="contact">
+    <h2>18. Contact us</h2>
+    <p>appcraftstudio<br>Email: <a href="mailto:craftconsole88@gmail.com">craftconsole88@gmail.com</a></p>
+  </section>
+
+  <footer>© 2026 appcraftstudio · <a href="../">Privacy Policy</a></footer>
+</div>
+</body>
+</html>

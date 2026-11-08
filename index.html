@@ -32,7 +32,7 @@
 <body>
 
 <h1>PdfCraft — Privacy Policy</h1>
-<p class="updated">Last updated: 24 October 2026</p>
+<p class="updated">Last updated: 8 November 2026</p>
 
 <p>
   PdfCraft is a PDF app for Android, published by appcraftstudio
@@ -44,21 +44,23 @@
   <strong>In short:</strong> your documents stay on your phone. Only when you
   use <strong>Ultra scan</strong> is a page image sent off the phone, to be read
   by Google's Gemini AI. To keep your Ultra scan balance we store an anonymous
-  install ID with it. The only ads are <strong>optional</strong> video ads you
-  choose to watch to earn a free Ultra scan page, served by Google AdMob. We
-  never sell your data.
+  install ID with it. PdfCraft is free and shows ads served by
+  <strong>Google AdMob</strong>; ads never receive your documents. We never
+  sell your data.
 </div>
 
 <h2>Documents and files</h2>
 <p>
   When you choose a PDF or a photo, Android copies it into PdfCraft's own
   private storage area on your device. All editing — merging, splitting,
-  rotating, watermarking, numbering, page removal, text editing and normal
-  scanning — happens locally on your phone.
+  rotating, watermarking, numbering, page removal, text editing, signing,
+  converting PDFs to Word and normal scanning — happens locally on your phone.
 </p>
 <ul>
   <li>Your documents are <strong>never uploaded</strong> to us. The only
       exception is a scanned page you choose to read with Ultra scan, below.</li>
+  <li>Signatures you draw or add are kept only on your phone, so you can use
+      them again. You can delete them from the signature panel at any time.</li>
   <li>Finished files are written to the app's private storage and handed to
       Android's share sheet only when you ask to share or save them. Where they
       go from there is your choice.</li>
@@ -101,11 +103,13 @@
   purchase with Google before adding credits, and checks daily for refunds.
 </p>
 
-<h2>Optional video ads for free pages</h2>
+<h2>Ads</h2>
 <p>
-  On the <em>Ultra scan credits</em> screen you can choose to watch a short
-  video ad to earn a free Ultra scan page, a few times a day. Ads are shown only
-  when you tap <em>Watch ad</em>; PdfCraft shows no other ads.
+  PdfCraft is free to use and shows ads. Now and then, when you go back to the
+  home screen after finishing a task, a full-screen ad may appear — never while
+  you are working on a document. On the <em>Ultra scan credits</em> screen you
+  can also choose to watch a short video ad to earn a free Ultra scan page, a
+  few times a day.
 </p>
 <ul>
   <li>The ads are provided by <strong>Google AdMob</strong>. When an ad is
@@ -116,16 +120,28 @@
       derived from your IP address. Google uses it to show and measure ads, to
       prevent fraud and, where you allow it, to personalise ads — see
       <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>.</li>
-  <li>So the free page reaches the right balance, the app passes your install
-      ID with the ad request, and AdMob sends it back to our server with a
-      transaction ID when you finish the ad. We do not receive your advertising
-      ID.</li>
+  <li>So a free page reaches the right balance, the app passes your install
+      ID with a video ad you choose to watch, and AdMob sends it back to our
+      server with a transaction ID when you finish the ad. We do not receive your
+      advertising ID.</li>
+  <li>Your documents, scans and signatures are never shared with AdMob or with
+      advertisers.</li>
   <li>In the European Economic Area and the UK the app asks for your consent
       before showing ads, and <em>Settings → Privacy choices for ads</em> lets you
       change it. Anywhere, you can reset or delete your advertising ID, or opt out
       of personalised ads, in your phone's Settings → Google → Ads (or Settings →
       Privacy → Ads).</li>
 </ul>
+
+<h2>Document scanner</h2>
+<p>
+  Scanning with the camera uses Google's ML Kit document scanner, provided by
+  Google Play services. It runs on your phone and hands back only the pages you
+  scan. Google may collect diagnostic and usage information about the scanner
+  itself, under the
+  <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Your
+  scanned pages are not sent anywhere unless you choose Ultra scan.
+</p>
 
 <h2>Fonts</h2>
 <p>
@@ -141,25 +157,38 @@
   <li><strong>Google (Gemini API)</strong> — Ultra scan page images, to read them.</li>
   <li><strong>Cloudflare</strong> — hosts our server and its database: requests including your IP address, your install ID, balance and purchase records.</li>
   <li><strong>Google Play</strong> — purchases, purchase checks and refunds.</li>
-  <li><strong>Google AdMob</strong> — the optional video ads, as described above.</li>
+  <li><strong>Google AdMob</strong> — ads, as described above.</li>
+  <li><strong>Google Play services</strong> — the document scanner, as described above.</li>
   <li><strong>Google Fonts</strong> — font downloads.</li>
 </ul>
 <p>We may also disclose information if the law requires it.</p>
 
 <h2>Permissions</h2>
+<p>PdfCraft requests:</p>
+<ul>
+  <li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> — Ultra scan,
+      purchases, ads and fonts;</li>
+  <li>Google Play Billing — in-app purchases;</li>
+  <li>the advertising ID permission (<code>AD_ID</code>) and Android's ad services
+      permissions (<code>ACCESS_ADSERVICES_AD_ID</code>,
+      <code>ACCESS_ADSERVICES_ATTRIBUTION</code>,
+      <code>ACCESS_ADSERVICES_TOPICS</code>) — used by Google AdMob for ads;</li>
+  <li>two that come with libraries the app is built on:
+      <code>FOREGROUND_SERVICE</code>, used by Android's background task
+      scheduler, and access to Google Play's install referrer service, which
+      PdfCraft does not use.</li>
+</ul>
 <p>
-  PdfCraft requests <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>
-  (Ultra scan, purchases, ads and fonts), Google Play Billing (buying credits),
-  and the advertising ID permission (<code>AD_ID</code>) used by Google AdMob for
-  the optional ads. It does not request access to your photos, files, camera,
-  microphone, contacts or location: documents are chosen through Android's own
-  file picker, and scanning uses Google's document scanner, which hands back only
-  the pages you scan.
+  It does not request access to your photos, files, camera, microphone,
+  contacts or location: documents and photos are chosen through Android's own
+  pickers, and scanning uses Google's document scanner or your phone's camera
+  app, which hand back only the pages you scan.
 </p>
 
 <h2>Your choices</h2>
 <ul>
-  <li><strong>Don't use Ultra scan or ads.</strong> Everything else in PdfCraft works without sending your documents anywhere.</li>
+  <li><strong>Don't use Ultra scan.</strong> Everything else in PdfCraft works without sending your documents anywhere.</li>
+  <li><strong>Limit ad personalisation.</strong> Reset or delete your advertising ID, or opt out of personalised ads, in your phone's settings, as described under Ads.</li>
   <li><strong>See or delete your server data.</strong> Email us with the install ID shown on the <em>Ultra scan credits</em> screen and we will tell you what we hold or delete it within 30 days. Deleting it also removes unused credits.</li>
   <li>Depending on where you live, laws such as India's Digital Personal Data Protection Act, 2023 or the EU GDPR give you further rights to access, correct or erase your data. Contact us to use them.</li>
 </ul>

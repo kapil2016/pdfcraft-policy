@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PdfCraft — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font: 15px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
+    max-width: 680px; margin: 0 auto; padding: 32px 28px 64px;
+    color: #111827; background: #fff; user-select: text;
+  }
+  h1 { font-size: 26px; letter-spacing: -0.5px; margin: 0 0 6px; }
+  h2 { font-size: 18px; letter-spacing: -0.2px; margin: 30px 0 8px; }
+  .updated { color: #6B7280; font-size: 13px; margin-bottom: 26px; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  code { background: #F3F4F8; padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+  a { color: #4F46E5; }
+  .note { background: #F7F8FC; border-left: 3px solid #4F46E5;
+          padding: 12px 16px; border-radius: 0 8px 8px 0; margin: 18px 0; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #E5E7EB; background: #0B1020; }
+    code, .note { background: #171C2E; }
+    .updated { color: #9CA3AF; }
+    a { color: #A5B4FC; }
+  }
+</style>
+</head>
+<body>
+
+<h1>PdfCraft — Privacy Policy</h1>
+<p class="updated">PdfCraft for Windows and macOS · Last updated: 27 October 2026</p>
+
+<p>
+  PdfCraft is a PDF editor, scanner, viewer and toolkit for Windows and macOS,
+  published by Kapil Kumar ("we", "us"). This policy explains what the app does
+  and does not do with your information. It is short because the app does very
+  little with it.
+</p>
+
+<div class="note">
+  <strong>In one sentence:</strong> PdfCraft does not collect any personal data,
+  and your documents stay on your computer — unless you choose an Ultra scan,
+  which sends that scan's pages directly to Google, with your own API key, to be
+  read.
+</div>
+
+<h2>Documents and files</h2>
+<p>
+  You choose documents through your system's own Open dialog, by dragging them
+  onto the window, or by opening them with PdfCraft from File Explorer or
+  Finder. PdfCraft can read only the files you give it this way. All
+  processing — viewing, searching, editing, scanning, merging, splitting,
+  rotating, watermarking, numbering and page removal — happens locally, on your
+  computer's own processor. The one exception is an Ultra scan, described below,
+  which happens only when you ask for it.
+</p>
+<ul>
+  <li>Your documents are <strong>never uploaded</strong> to us. We have no
+      servers that receive your files, and no way to see them.</li>
+  <li><strong>My Files.</strong> PDFs you save in the editor, your scans and the
+      results of the tools are kept as ordinary files in a <code>PdfCraft</code>
+      folder in your Documents folder, where you can open, move, back up or
+      delete them like any other file. To show them, the app keeps a list of
+      them and a small picture of each first page in its own data folder on
+      this computer. Deleting a file in the app moves it to the Recycle Bin or
+      Trash.</li>
+  <li>The viewer remembers, on this computer only, whether you prefer night mode
+      and the page you were reading in recent documents, so it can pick up where
+      you left off. The scanner remembers its settings (such as whether to find
+      the page's edges automatically) and a short list of your recent Ultra
+      scans (their names, page counts and dates). None of this is ever sent
+      anywhere, and uninstalling the app removes it; the PDFs in My Files stay
+      yours, in your Documents folder.</li>
+</ul>
+
+<h2>The camera</h2>
+<p>
+  If you scan with a camera, PdfCraft uses your computer's camera while the
+  scan screen is open, to show you the picture and take the photos you ask for.
+  Your operating system may ask your permission first, and you can turn camera
+  access off at any time in its privacy settings. The photos are processed on
+  your computer and kept only in the app's memory until the scan is saved as a
+  PDF; they are never uploaded, except the pages of an Ultra scan, below.
+  Scanning pictures from your disk works the same way, without the camera.
+</p>
+
+<h2>Ultra scan, with your own Google Gemini API key</h2>
+<p>
+  An Ultra scan reads the words on scanned pages and rebuilds them as real text.
+  The reading is done by Google's Gemini service, with an API key that you
+  create in Google AI Studio and paste into the app. It is entirely optional:
+  every other feature, including normal scans, works without it.
+</p>
+<ul>
+  <li><strong>What is sent, and when:</strong> only when you click
+      <em>Read</em> on an Ultra scan, the straightened pictures of that scan's
+      pages are sent from your computer directly to Google's Gemini API
+      (<code>generativelanguage.googleapis.com</code>), together with your key
+      and instructions for reading the page. When you save a key, one short test
+      request is sent to check that it works. Nothing else is sent: not your
+      other documents, not your files, not anything about you.</li>
+  <li><strong>We are not involved.</strong> The requests go from your computer
+      to Google; no server of ours sees your pages, the text read from them, or
+      your key.</li>
+  <li><strong>Google's terms apply.</strong> What Google does with the pages is
+      governed by the terms of your key —
+      <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noreferrer">the Gemini API Additional Terms of Service</a>
+      and <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">Google's Privacy Policy</a>.
+      Please read them: for keys on Google's free tier, those terms allow Google
+      to use what is sent to improve its products, and allow human reviewers to
+      read it. Do not use an Ultra scan for a document you would not want
+      handled that way; a normal scan never leaves your computer.</li>
+  <li><strong>Your key</strong> is stored on this computer only, encrypted by
+      your operating system (Windows or the macOS Keychain), and is sent only to
+      Google, with your Ultra scan requests. You can remove it at any time in
+      Settings → Ultra scan.</li>
+</ul>
+
+<h2>Data we collect</h2>
+<p>
+  None. PdfCraft contains no analytics, no advertising, no crash reporting, no
+  tracking software and no third-party SDKs that collect data. We do not ask you
+  to create an account, and there is no sign-in.
+</p>
+<p>
+  We do not collect your name, email address, phone number, contacts, location,
+  device identifiers, or usage statistics.
+</p>
+
+<h2>The network requests the app makes</h2>
+<p>
+  PdfCraft works without an internet connection, except for an Ultra scan,
+  described above. There is one other exception: if you use the PDF editor and
+  choose a font that is not already cached, or type characters the document's
+  own font cannot draw, the app downloads that font file from Google Fonts
+  (<code>fonts.gstatic.com</code>) and keeps it on your computer so it does not
+  need to download it again.
+</p>
+<ul>
+  <li>Only the font file is requested. <strong>Your document is not sent, not
+      referenced, and not involved in any way.</strong></li>
+  <li>The request is made without cookies or credentials.</li>
+  <li>As with any request to any website, Google receives the network
+      information inherent to serving it, such as your IP address. This is
+      governed by
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">Google's Privacy Policy</a>.</li>
+  <li>The app refuses every other network request, so nothing else can be sent
+      even by mistake. If you never need a new font and never use an Ultra scan,
+      PdfCraft makes no network requests at all.</li>
+  <li>Links inside a PDF you are reading open in your web browser only after
+      you confirm, and only web and email links are followed.</li>
+</ul>
+
+<h2>Children</h2>
+<p>
+  PdfCraft is a general-purpose utility and is not directed at children. Because
+  the app collects no data at all, it collects no data from children either.
+</p>
+
+<h2>Changes to this policy</h2>
+<p>
+  If the app's behaviour ever changes in a way that affects this policy, we will
+  update this page and change the date at the top before releasing that version.
+</p>
+
+<h2>Contact</h2>
+<p>
+  Questions about this policy or about the app:
+  <a href="mailto:kapilkumardu.ramjas@gmail.com" target="_blank" rel="noreferrer">kapilkumardu.ramjas@gmail.com</a>
+</p>
+
+</body>
+</html>

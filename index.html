@@ -32,10 +32,10 @@
 <body>
 
 <h1>PdfCraft — Privacy Policy</h1>
-<p class="updated">Last updated: 8 November 2026</p>
+<p class="updated">Last updated: 20 December 2026</p>
 
 <p>
-  PdfCraft is a PDF app for Android, published by appcraftstudio
+  PdfCraft is a PDF app for Android, iPhone and iPad, published by appcraftstudio
   ("we", "us"). This policy explains what the app does and does not do with
   your information.
 </p>
@@ -44,9 +44,9 @@
   <strong>In short:</strong> your documents stay on your phone. Only when you
   use <strong>Ultra scan</strong> is a page image sent off the phone, to be read
   by Google's Gemini AI. To keep your Ultra scan balance we store an anonymous
-  install ID with it. PdfCraft is free and shows ads served by
-  <strong>Google AdMob</strong>; ads never receive your documents. We never
-  sell your data.
+  install ID with it. On Android, PdfCraft is free and shows ads served by
+  <strong>Google AdMob</strong>; ads never receive your documents. The iPhone
+  and iPad app shows no ads and does not track you. We never sell your data.
 </div>
 
 <h2>Documents and files</h2>
@@ -151,19 +151,50 @@
   request, Google receives your IP address.
 </p>
 
+<h2>On iPhone and iPad</h2>
+<p>
+  Everything above applies to the iPhone and iPad app too, with these differences:
+</p>
+<ul>
+  <li><strong>No ads and no tracking.</strong> The iPhone and iPad app does not
+      show ads, never starts an ad network, does not use your
+      advertising identifier (IDFA) and does not track you across other
+      companies' apps or websites. The free-page-for-watching-an-ad option is
+      available on Android only.</li>
+  <li><strong>Install ID.</strong> Instead of an Android identifier, the app
+      creates a random ID and keeps it in the iOS Keychain, so your Ultra scan
+      balance survives a reinstall. Only a one-way hash (SHA-256) of it is sent
+      to our server. It is not linked to your name, email, phone number or
+      Apple Account.</li>
+  <li><strong>Purchases</strong> are made and paid for through the
+      <strong>App Store</strong>. We never see your card, UPI or other payment
+      details, your name, email or Apple Account. Our server checks each purchase
+      with Apple's App Store Server API before adding credits, and Apple tells
+      our server about refunds so refunded credits can be removed. Against your
+      install ID we store the App Store transaction ID, product and credits.</li>
+  <li><strong>Camera and photos.</strong> Scanning uses Apple's document camera,
+      and photos are chosen through Apple's photo picker. The app asks for camera
+      or photo access only when you use those features, and only the pages or
+      photos you pick are given to the app. Reading the words on a scanned page
+      for normal scans happens on your device.</li>
+  <li><strong>Files</strong> are opened through the Files app and saved or
+      shared only when you choose to.</li>
+</ul>
+
 <h2>Who we share data with</h2>
 <p>We do not sell, rent or trade your data. It is handled only by the services that make the features work:</p>
 <ul>
   <li><strong>Google (Gemini API)</strong> — Ultra scan page images, to read them.</li>
   <li><strong>Cloudflare</strong> — hosts our server and its database: requests including your IP address, your install ID, balance and purchase records.</li>
-  <li><strong>Google Play</strong> — purchases, purchase checks and refunds.</li>
-  <li><strong>Google AdMob</strong> — ads, as described above.</li>
-  <li><strong>Google Play services</strong> — the document scanner, as described above.</li>
+  <li><strong>Google Play</strong> — purchases, purchase checks and refunds (Android).</li>
+  <li><strong>Apple (App Store)</strong> — purchases, purchase checks and refunds (iPhone and iPad).</li>
+  <li><strong>Google AdMob</strong> — ads on Android, as described above.</li>
+  <li><strong>Google Play services</strong> — the document scanner on Android, as described above.</li>
   <li><strong>Google Fonts</strong> — font downloads.</li>
 </ul>
 <p>We may also disclose information if the law requires it.</p>
 
-<h2>Permissions</h2>
+<h2>Permissions (Android)</h2>
 <p>PdfCraft requests:</p>
 <ul>
   <li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> — Ultra scan,

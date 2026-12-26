@@ -32,26 +32,28 @@
 <body>
 
 <h1>PdfCraft — Privacy Policy</h1>
-<p class="updated">Last updated: 20 December 2026</p>
+<p class="updated">Last updated: 26 December 2026</p>
 
 <p>
   PdfCraft is a PDF app for Android, iPhone and iPad, published by appcraftstudio
   ("we", "us"). This policy explains what the app does and does not do with
-  your information.
+  your information. Where the Android app and the iPhone and iPad app differ, it
+  says so.
 </p>
 
 <div class="note">
   <strong>In short:</strong> your documents stay on your phone. Only when you
   use <strong>Ultra scan</strong> is a page image sent off the phone, to be read
   by Google's Gemini AI. To keep your Ultra scan balance we store an anonymous
-  install ID with it. On Android, PdfCraft is free and shows ads served by
-  <strong>Google AdMob</strong>; ads never receive your documents. The iPhone
-  and iPad app shows no ads and does not track you. We never sell your data.
+  install ID with it. The Android app shows ads served by
+  <strong>Google AdMob</strong>, which never receive your documents; the iPhone
+  and iPad app shows no ads. We never
+  sell your data.
 </div>
 
 <h2>Documents and files</h2>
 <p>
-  When you choose a PDF or a photo, Android copies it into PdfCraft's own
+  When you choose a PDF or a photo, it is copied into PdfCraft's own
   private storage area on your device. All editing — merging, splitting,
   rotating, watermarking, numbering, page removal, text editing, signing,
   converting PDFs to Word and normal scanning — happens locally on your phone.
@@ -62,23 +64,25 @@
   <li>Signatures you draw or add are kept only on your phone, so you can use
       them again. You can delete them from the signature panel at any time.</li>
   <li>Finished files are written to the app's private storage and handed to
-      Android's share sheet only when you ask to share or save them. Where they
+      your phone's share sheet only when you ask to share or save them. Where they
       go from there is your choice.</li>
-  <li>You can delete the app's files from within the app, or by clearing the
-      app's storage in Android Settings. Uninstalling the app removes them all.</li>
+  <li>You can delete the app's files from within the app, or, on Android, by clearing the
+      app's storage in Settings. Uninstalling the app removes them all.</li>
 </ul>
 
 <h2>Ultra scan</h2>
 <p>
-  Ultra scan turns a scanned page into editable text. When you start it, each
-  page image is sent over an encrypted (HTTPS) connection to our server, which
+  Ultra scan turns a scanned page into editable text. On iPhone and iPad
+  the app asks for your permission before the first page is sent, and you can
+  withdraw it at any time in PdfCraft's <em>Settings → Allow sending pages to
+  Google Gemini</em>. When you start an Ultra scan, each page image is sent over an encrypted (HTTPS) connection to our server, which
   passes it to Google's Gemini API to read the text and layout. The result comes
   back to your phone. Our server does not store page images or their text.
   Google processes the image under the
   <a href="https://ai.google.dev/gemini-api/terms">Gemini API Terms of Service</a>.
 </p>
 <p>
-  If you add your own Gemini API key instead, pages go straight from your phone
+  In the Android app you can add your own Gemini API key instead. Pages then go straight from your phone
   to Google under your key, and do not pass through our server. The key is kept
   on your phone only.
 </p>
@@ -86,26 +90,36 @@
 <h2>Your Ultra scan balance and purchases</h2>
 <p>
   Ultra scan is paid in page credits: every install gets a few free pages, and
-  you can buy more or earn them by watching an ad. So that your balance survives
+  you can buy more or, on Android, earn them by watching an ad. So that your balance survives
   reinstalls, the app creates an <strong>install ID</strong>: a one-way hash
-  (SHA-256) of the device identifier Android provides to this app. It cannot be
-  turned back into that identifier and is not linked to your name, email, phone
-  number or Google account. Our server stores, against it:
+  (SHA-256). On Android it is made from the device identifier Android provides to
+  this app; on iPhone and iPad, from a random number the app creates and keeps in
+  the device's Keychain, where it can remain after the app is deleted. It cannot
+  be turned back into what it was made from and is not linked to your name, email,
+  phone number, Google account or Apple Account. Our server stores, against it:
 </p>
 <ul>
   <li>your free and bought page balance, and a record of pages read, bought and refunded;</li>
-  <li>your Google Play purchase records: purchase token, order ID, product and credits;</li>
-  <li>a record of each free page earned by watching an ad: AdMob's transaction ID for the reward, the ad unit and the date.</li>
+  <li>your purchase records: from Google Play, the purchase token, order ID, product and credits; from the App Store, the transaction ID, product and credits;</li>
+  <li>on Android, a record of each free page earned by watching an ad: AdMob's transaction ID for the reward, the ad unit and the date.</li>
 </ul>
 <p>
-  Purchases are made and paid for through Google Play. We never see your card,
-  UPI or other payment details, your name or your email. Our server checks each
-  purchase with Google before adding credits, and checks daily for refunds.
+  Purchases are made and paid for through Google Play or, on iPhone and iPad,
+  Apple's App Store. We never see your card,
+  UPI or other payment details, your name or your email. Our server checks that each
+  purchase is genuine before adding credits, and is told by Google or Apple when
+  one is refunded, so refunded credits can be removed.
 </p>
 
 <h2>Ads</h2>
 <p>
-  PdfCraft is free to use and shows ads. Now and then, when you go back to the
+  <strong>The iPhone and iPad app shows no ads.</strong> It contains the Google
+  Mobile Ads software, but the app never starts it there. The iPhone
+  and iPad app does not use your advertising identifier (IDFA) and does not track you across other companies' apps
+  or websites.
+</p>
+<p>
+  The Android app is free to use and shows ads. Now and then, when you go back to the
   home screen after finishing a task, a full-screen ad may appear — never while
   you are working on a document. On the <em>Ultra scan credits</em> screen you
   can also choose to watch a short video ad to earn a free Ultra scan page, a
@@ -135,12 +149,27 @@
 
 <h2>Document scanner</h2>
 <p>
-  Scanning with the camera uses Google's ML Kit document scanner, provided by
+  <strong>On iPhone and iPad</strong>, scanning with the camera uses Apple's
+  document camera, which is part of iOS. The app asks for access to the camera
+  the first time.
+</p>
+<p>
+  <strong>On Android</strong>, scanning with the camera uses Google's ML Kit document scanner, provided by
   Google Play services. It runs on your phone and hands back only the pages you
   scan. Google may collect diagnostic and usage information about the scanner
   itself, under the
   <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Your
   scanned pages are not sent anywhere unless you choose Ultra scan.
+</p>
+
+<h2>Text in scanned pages</h2>
+<p>
+  When you edit a scanned page in the editor, Google's ML Kit reads the text in it
+  on your phone. The page and its text are not sent to Google. ML Kit may send
+  Google technical information about its own use, such as device and app details,
+  an identifier for the installation and performance measurements — see
+  <a href="https://developers.google.com/ml-kit/ios-data-disclosure">ML Kit's data disclosure for iOS</a>
+  and <a href="https://developers.google.com/ml-kit/android-data-disclosure">for Android</a>.
 </p>
 
 <h2>Fonts</h2>
@@ -151,51 +180,29 @@
   request, Google receives your IP address.
 </p>
 
-<h2>On iPhone and iPad</h2>
-<p>
-  Everything above applies to the iPhone and iPad app too, with these differences:
-</p>
-<ul>
-  <li><strong>No ads and no tracking.</strong> The iPhone and iPad app does not
-      show ads, never starts an ad network, does not use your
-      advertising identifier (IDFA) and does not track you across other
-      companies' apps or websites. The free-page-for-watching-an-ad option is
-      available on Android only.</li>
-  <li><strong>Install ID.</strong> Instead of an Android identifier, the app
-      creates a random ID and keeps it in the iOS Keychain, so your Ultra scan
-      balance survives a reinstall. Only a one-way hash (SHA-256) of it is sent
-      to our server. It is not linked to your name, email, phone number or
-      Apple Account.</li>
-  <li><strong>Purchases</strong> are made and paid for through the
-      <strong>App Store</strong>. We never see your card, UPI or other payment
-      details, your name, email or Apple Account. Our server checks each purchase
-      with Apple's App Store Server API before adding credits, and Apple tells
-      our server about refunds so refunded credits can be removed. Against your
-      install ID we store the App Store transaction ID, product and credits.</li>
-  <li><strong>Camera and photos.</strong> Scanning uses Apple's document camera,
-      and photos are chosen through Apple's photo picker. The app asks for camera
-      or photo access only when you use those features, and only the pages or
-      photos you pick are given to the app. Reading the words on a scanned page
-      for normal scans happens on your device.</li>
-  <li><strong>Files</strong> are opened through the Files app and saved or
-      shared only when you choose to.</li>
-</ul>
-
 <h2>Who we share data with</h2>
 <p>We do not sell, rent or trade your data. It is handled only by the services that make the features work:</p>
 <ul>
   <li><strong>Google (Gemini API)</strong> — Ultra scan page images, to read them.</li>
   <li><strong>Cloudflare</strong> — hosts our server and its database: requests including your IP address, your install ID, balance and purchase records.</li>
-  <li><strong>Google Play</strong> — purchases, purchase checks and refunds (Android).</li>
-  <li><strong>Apple (App Store)</strong> — purchases, purchase checks and refunds (iPhone and iPad).</li>
+  <li><strong>Google Play</strong> — purchases, purchase checks and refunds.</li>
+  <li><strong>Apple App Store</strong> — purchases and refunds on iPhone and iPad.</li>
   <li><strong>Google AdMob</strong> — ads on Android, as described above.</li>
   <li><strong>Google Play services</strong> — the document scanner on Android, as described above.</li>
+  <li><strong>Google ML Kit</strong> — technical information about text recognition, as described above.</li>
   <li><strong>Google Fonts</strong> — font downloads.</li>
 </ul>
 <p>We may also disclose information if the law requires it.</p>
 
-<h2>Permissions (Android)</h2>
-<p>PdfCraft requests:</p>
+<h2>Permissions</h2>
+<p>
+  <strong>On iPhone and iPad</strong>, PdfCraft asks to use the camera when you
+  scan or take a photo. Photos are chosen through Apple's photo picker and files
+  through the Files app; the app may ask for photo access when you use it, and is
+  given only what you pick. It does not ask for your location, contacts or
+  microphone.
+</p>
+<p><strong>On Android</strong>, PdfCraft requests:</p>
 <ul>
   <li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> — Ultra scan,
       purchases, ads and fonts;</li>
@@ -210,7 +217,7 @@
       PdfCraft does not use.</li>
 </ul>
 <p>
-  It does not request access to your photos, files, camera, microphone,
+  On Android it does not request access to your photos, files, camera, microphone,
   contacts or location: documents and photos are chosen through Android's own
   pickers, and scanning uses Google's document scanner or your phone's camera
   app, which hand back only the pages you scan.
@@ -219,7 +226,8 @@
 <h2>Your choices</h2>
 <ul>
   <li><strong>Don't use Ultra scan.</strong> Everything else in PdfCraft works without sending your documents anywhere.</li>
-  <li><strong>Limit ad personalisation.</strong> Reset or delete your advertising ID, or opt out of personalised ads, in your phone's settings, as described under Ads.</li>
+  <li><strong>Withdraw permission for Ultra scan (iPhone and iPad).</strong> Turn off <em>Allow sending pages to Google Gemini</em> in PdfCraft's Settings.</li>
+  <li><strong>Limit ad personalisation (Android).</strong> Reset or delete your advertising ID, or opt out of personalised ads, in your phone's settings, as described under Ads.</li>
   <li><strong>See or delete your server data.</strong> Email us with the install ID shown on the <em>Ultra scan credits</em> screen and we will tell you what we hold or delete it within 30 days. Deleting it also removes unused credits.</li>
   <li>Depending on where you live, laws such as India's Digital Personal Data Protection Act, 2023 or the EU GDPR give you further rights to access, correct or erase your data. Contact us to use them.</li>
 </ul>
